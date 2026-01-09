@@ -1,0 +1,28 @@
+# Core
+Django>=4.2,<5.1
+gunicorn>=21.2
+
+# Database
+psycopg2-binary>=2.9
+
+# Static files
+whitenoise>=6.6
+
+# Environment variables
+python-decouple>=3.8
+
+# Forms & utilities
+django-widget-tweaks>=1.5
+
+# Image handling (for project screenshots / blog images)
+Pillow>=10.0
+
+# Security & helpers
+django-cors-headers>=4.3
+
+# Optional: Markdown blog support
+Markdown>=3.5
+
+# Optional: Django admin enhancements (can remove if unused)
+django-admin-interface>=0.28
+django-colorfield>=0.11

@@ -1,0 +1,5 @@
+# Files to ignore
+
+.virtualenv/
+to-do.mkd/
+portfolio-builder-ideas.md/
